@@ -42,6 +42,19 @@
 6) Select the `x64` solution platform
 7) Build the `opus` target
 
+## Opusfile
+
+1) Open `opusfile/win32/VS2010/opusfile.sln`
+2) Convert solution to VS2017
+3) Select the `Release` solution configuration
+4) Select the `Win32` solution platform
+5) Build the `opus` target
+6) Open the `Configuration Manager`
+7) Change the active solution platform to `x64`
+8) Create the `<New...>` platform called `x64` for `opusfile`
+9) Select the `x64` solution platform
+10) Build the `opus` target
+
 ## libjpeg-turbo
 
 This build uses JOM and NASM, make sure they are available on your system.
