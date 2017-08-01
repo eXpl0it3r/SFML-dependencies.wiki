@@ -1,5 +1,3 @@
-# Visual Studio 2017
-
 *Also applies to other Visual Studio versions.*
 
 ## OGG
