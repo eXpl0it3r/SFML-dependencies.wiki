@@ -9,13 +9,15 @@
 
 ## Opus
 
-1) `cd <PATH-TO>/opus`
-2) `PATH="${PATH}:<PATH-TO-X86-COMPILER>/bin"`
-3) `./configure --prefix=<PATH-TO>/opus/installx86 --enable-static`
-4) `make -j8`
-5) `make install`
-6) `make clean`
-7) `PATH="${ORG_PATH}:<PATH-TO-X64-COMPILER>/bin"`
-8) `./configure --prefix=<PATH-TO>/installx64 --enable-static`
-9) `make -j8`
-10) `make install`
+```
+cd <PATH-TO>/opus
+PATH="${PATH}:<PATH-TO-X86-COMPILER>/bin"
+./configure --prefix=<PATH-TO>/opus/installx86 --enable-static --disable-shared
+make -j8
+make install-strip
+make clean
+PATH="${ORG_PATH}:<PATH-TO-X64-COMPILER>/bin"
+./configure --prefix=<PATH-TO>/installx64 --enable-static --disable-shared
+make -j8
+make install-strip
+```
