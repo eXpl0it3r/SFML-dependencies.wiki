@@ -1,0 +1,1 @@
+All the information on how to build SFML's dependencies.
