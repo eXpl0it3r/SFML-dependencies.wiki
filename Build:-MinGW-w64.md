@@ -41,3 +41,15 @@ PATH="${ORG_PATH}:<PATH-TO-X64-COMPILER>/bin"
 make -j8
 make install-strip
 ```
+
+## OpenAL Soft
+
+Since we want to use the same DLL for Visual Studio and MinGW, we'll make use of being able to convert *.lib files to *.a files for import libraries.
+
+1. Get a copy of [LIB2A](https://code.google.com/archive/p/lib2a/)
+2. Open the VS OpenAL x86 *.lib and *.dll file
+3. Click convert
+4. Copy the *.a file from the bin/ directory
+5. Open the VS OpenAL x64 *.lib and *.dll file
+6. Click convert
+7. Copy the *.a file from the bin/ directory
