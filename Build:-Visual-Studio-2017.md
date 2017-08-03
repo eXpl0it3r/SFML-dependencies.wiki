@@ -1,5 +1,10 @@
 *Also applies to other Visual Studio versions.*
 
+## General Configurations
+
+* Use Unicode Character Set for all the libraries
+* Use the Windows XP tool chains in order keep support for Windows XP
+
 ## OGG
 
 1) Open `ogg/win32/VS2010/libogg_static.sln`
@@ -115,34 +120,24 @@ This build uses JOM and NASM, make sure they are available on your system.
 
 ## OpenAL Soft
 
-1) Open a `x86 Native Tools Command Prompt for VS 2017`
-2) Navigate to the `<PATH-TO>/openal-soft` directory
-3) Run `cmake-gui` in the command prompt
-4) Select `<PATH-TO>/openal-soft` as source directory
-5) Select `<PATH-TO>/openal-soft/build` as build directory
-6) Select `NMake Makefiles JOM` as generator
-7) Set `CMAKE_BUILD_TYPE` to `Release`
-8) Set `CMAKE_INSTALL_PREFIX` to `<PATH-TO>/openal-soft/install/x86`
-9) Uncheck `ALSOFT_TESTS`
-10) Uncheck `ALSOFT_UTILS`
-11) Uncheck `ALSOFT_EXAMPLES`
-12) Check `FORCE_STATIC_VCRT`
-13) In the command prompt run `cd build` then `jom install -j8`
-14) Delete the cache in CMake
-15) Close CMake and the command prompt
-16) Open a `x64 Native Tools Command Prompt for VS 2017`
-17) Navigate to the `<PATH-TO>/openal-soft` directory
-18) Run `cmake-gui` in the command prompt
-19) Select `<PATH-TO>/openal-soft` as source directory
-20) Select `<PATH-TO>/openal-soft/build` as build directory
-21) Select `NMake Makefiles JOM` as generator
-22) Set `CMAKE_BUILD_TYPE` to `Release`
-23) Set `CMAKE_INSTALL_PREFIX` to `<PATH-TO>/openal-soft/install/x64`
-24) Uncheck `ALSOFT_TESTS`
-25) Uncheck `ALSOFT_UTILS`
-26) Uncheck `ALSOFT_EXAMPLES`
-27) Check `FORCE_STATIC_VCRT`
-28) In the command prompt run `cd build` then `jom install -j8`
+1. Run the CMake GUI
+2. Clear the CMake cache
+3. Select `<PATH-TO>/openal-soft` as source directory
+4. Select `<PATH-TO>/openal-soft/build` as build directory
+5. Select `Visual Studio 15 2017 [|Win64]` as generator
+6. Set `CMAKE_BUILD_TYPE` to `MinSizeRel`
+7. Set `CMAKE_INSTALL_PREFIX` to `<PATH-TO>/openal-soft/install/x86`
+8. Uncheck `ALSOFT_TESTS`
+9. Uncheck `ALSOFT_UTILS`
+10. Uncheck `ALSOFT_EXAMPLES`
+11. Check `FORCE_STATIC_VCRT`
+12. Open the generated solution
+13. Select the `MinSizeRel` solution configuration
+14. Ensure `Unicode Character Set` is selected
+15. Ensure the `_xp` tool chain is selected
+16. Add `C:\Program Files (x86)\Windows Kits\10\Include\10.0.14393.0\shared` to the `Additional Include Directories`
+17. Build the INSTALL target
+18. Repeat for other architecture
 
 ## STB
 
