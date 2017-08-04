@@ -4,6 +4,7 @@
 
 * Use Unicode Character Set for all the libraries
 * Use the Windows XP tool chains in order keep support for Windows XP
+* Compile as C Code
 
 ## OGG
 
