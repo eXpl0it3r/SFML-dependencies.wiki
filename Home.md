@@ -2,17 +2,22 @@ All the information on how to build SFML's dependencies.
 
 # Building Instructions
 
-Using cmake:
-```
-git clone this repo ( only git cloning will work )
-Git clone each of the sub library in the root folder
-The freetype clone will have a folder named freetype, rename it to freetype2
-In each of the library directory execute  git submodule update --init . Then do this in the root directory.
+## Cloning
 
-mkdir build && cd build
-cmake ..
+First clone this repository, as it uses submodules make sure those are also cloned
 
-For Mingw Windows : 
-mkdir build && cd build
-cmake .. -G "MinGW Makefiles"
-```
+`git clone --recurse-submodules https://github.com/eXpl0it3r/SFML-dependencies`
+
+## Building with cmake
+
+First configure the project files:
+
+`cmake -B build`
+
+use the `-G` parameter to specify a non-default generator, if needed, e.g. for MinGW Makefiles
+
+`cmake -B build -G "MinGW Makefiles"
+
+Then build with
+
+`cmake --build build`
