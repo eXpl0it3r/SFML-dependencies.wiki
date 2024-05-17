@@ -16,7 +16,7 @@ First configure the project files:
 
 use the `-G` parameter to specify a non-default generator, if needed, e.g. for MinGW Makefiles
 
-`cmake -B build -G "MinGW Makefiles"
+`cmake -B build -G "MinGW Makefiles"`
 
 Then build with
 
