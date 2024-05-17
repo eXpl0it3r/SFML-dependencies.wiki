@@ -13,6 +13,6 @@ mkdir build && cd build
 cmake ..
 
 For Mingw Windows : 
-*`mkdir build && cd build`
-*cmake .. -G "MinGW Makefiles"
+mkdir build && cd build
+cmake .. -G "MinGW Makefiles"
 ```
